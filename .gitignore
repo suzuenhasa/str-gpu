@@ -1,0 +1,9 @@
+build/
+str-gpu
+*.o
+*.bam
+*.bai
+*.fa
+*.fa.gz
+*.tsv
+__pycache__/
